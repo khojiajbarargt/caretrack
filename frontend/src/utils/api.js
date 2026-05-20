@@ -1,5 +1,4 @@
-const BASE_URL = 'http://localhost:5000/api';
-
+const BASE_URL = 'https://caretrack-7a1w.onrender.com/api';
 let authToken = null;
 
 export function setAuthToken(token) {
